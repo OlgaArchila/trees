@@ -65,22 +65,29 @@ public class TreeDataStructure {
 
     public static void main(String[] args) { // Método principal
         // Creating nodes
-        Node root = new Node(1); // Crea el nodo raíz con valor 1
-        Node n2 = new Node(2); // Crea un nodo con valor 2
-        Node n3 = new Node(3); // Crea un nodo con valor 3
-        Node n4 = new Node(4); // Crea un nodo con valor 4
-        Node n5 = new Node(5); // Crea un nodo con valor 5
+        Node root = new Node(5); // Crea el nodo raíz con valor 5
+        Node n2 = new Node(7); // Crea un nodo con valor 7
+        Node n3 = new Node(0); // Crea un nodo con valor 0
+        Node n4 = new Node(11); // Crea un nodo con valor 11
+        Node n5 = new Node(3); // Crea un nodo con valor 3
+        Node n6 = new Node(9); // Crea un nodo con valor 9
+        Node n7 = new Node(10); // Crea un nodo con valor 10
+        Node n8 = new Node(11); // Crea un nodo con valor 11
+    
 
         // Constructing tree
         addChild(root, n2); // Añade n2 como hijo de root
         addChild(root, n3); // Añade n3 como hijo de root
         addChild(n2, n4); // Añade n4 como hijo de n2
         addChild(n2, n5); // Añade n5 como hijo de n2
-
-        System.out.println("Parents of each node:"); // Imprime título
+        addChild(n3, n6); // Añade n6 como hijo de n3
+        addChild(n3, n7); // Añade n7 como hijo de n3
+        addChild(n6, n8); // Añade n8 como hijo de n6
+        
+        System.out.println("Parents of each node---titulos:"); // Imprime título
         printParents(root, null); // Llama a la función para imprimir padres
 
-        System.out.println("Children of each node:"); // Imprime título
+        System.out.println("Children of each node---hijos:"); // Imprime título
         printChildren(root); // Llama a la función para imprimir hijos
 
         System.out.print("Leaf nodes: "); // Imprime título en la misma línea
